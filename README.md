@@ -1,2 +1,23 @@
-# baseball-games
-https://baseballgames.io/
+# that time i got weirdly addicted to baseball games during a meeting
+
+okay so i need to tell you about this thing that happened at work last week because it's genuinely funny and also i'm lowkey embarrassed but also not really? anyway.
+
+we were in this meeting that was going on for like two hours - you know the type where people keep saying the same things in slightly different ways and you're just sitting there like "we could have covered this in an email" - and i had my laptop open and was trying to look productive while also being completely checked out. i opened a new tab to check something and honestly i don't even remember what i was originally looking for, but somehow i ended up on this site with [baseball games](https://baseballgames.io/) and figured okay, why not, i'll play for like two minutes and then pay attention.
+
+fast forward to twenty minutes later and i'm genuinely locked in. like, fully concentrated, making micro-adjustments to my timing, getting way too invested in this pixelated little baseball game. the guy next to me kept giving me these weird looks because i was alternately staring super intensely at my screen and then quietly celebrating when i'd get a hit. at one point i actually whispered "YES" and he just looked at me with this mix of concern and confusion.
+
+what's funny is that i don't even care about baseball? like, i'll watch a game if it's on and i'm at a sports bar or whatever, but i'm not one of those people who can recite stats or knows everyone's batting average. but this game is just satisfying in this weird specific way. it's 2D, super simple graphics, nothing fancy, but there's something about the timing and the sound effects and just how straightforward it is that makes it weirdly addictive.
+
+the thing i wasn't expecting was how much i'd end up playing it outside of that meeting too. like, now when i'm waiting for my lunch to heat up, i'll play a couple rounds. when i'm on hold with customer service (which was 45 minutes last week, why is it always 45 minutes), i'm there with my phone, playing this game like it's the most natural thing in the world. my roommate walked into the kitchen yesterday and caught me playing while i was waiting for my tea to steep and was like "are you... are you playing baseball on your phone?" and i just nodded and kept going because at this point i'm past shame.
+
+it's become this weird little ritual throughout my day. i play for a few minutes when i first get to work, kind of as a warmup? then sometimes during my actual lunch break if i'm eating at my desk. then i'll play a bit before i head home. and honestly it's kind of nice? like, it's not this big involved thing that requires a lot of mental energy. it's just this simple, repetitive, satisfying little game that gives my brain a break from everything else that's going on.
+
+my nephew found me playing it this weekend and got super excited because he's actually into baseball and wanted to play too. so we spent like 20 minutes taking turns and he was giving me all this advice about timing and when to swing and getting way more into it than i was, which was honestly adorable. then he asked if i had any other games on my phone and i had to be like "buddy, this is literally a browser game, you just go to the website" and his mind was kind of blown.
+
+the other day i was at the dentist's office, waiting for my appointment, and this older guy next to me noticed me playing and started telling me about how he used to play baseball in high school and college and how this game reminded him of that time in his life. and we ended up having this whole conversation about baseball and sports and growing up in different decades and it was just... really nice? like, i went in feeling anxious about my appointment and left feeling warm and fuzzy because i had this random interaction with a stranger about a silly little game.
+
+i don't know, i think there's something kind of beautiful about how simple it is. no ads every five seconds, no in-app purchases, no "watch this video to continue playing" - it's just... a game. you go to the website, you play, you have a good time, you move on with your day. it feels almost old-fashioned in this weird way, even though it's literally on the internet.
+
+anyway, i'm sharing this because i think we all need these little pockets of simplicity in our days. everything is so complicated and demanding and performant all the time, and sometimes you just need to play a baseball game for five minutes and feel satisfied because you got a hit or because you're improving your timing or just because it's fun.
+
+if you're also stuck in endless meetings or waiting rooms or just need a little break in your day, maybe give it a try. or don't. i'm not your boss. but it's genuinely become this weird little bright spot in my routine and i'm kind of glad i accidentally found it during that meeting that could have been an email.
